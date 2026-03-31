@@ -35,7 +35,7 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(erro);
     }
 
-g    /**
+    /**
      * Trata a excecao de categoria nao encontrada, retornando HTTP 404.
      */
     @ExceptionHandler(CategoriaNotFoundException.class)
